@@ -1,0 +1,31 @@
+<box border radius="lg" padding={3}>
+  <row align="center" justify="end">
+    <box border radius="md" padding={2}>
+      <row align="center">
+        <icon name="search" size="sm" color="secondary"/>
+        <text color="secondary">Go to file</text>
+      </row>
+    </box>
+    <box border={{size:2,color:"#ef4444"}} radius="md" padding={2}>
+      **Add file ▾**
+    </box>
+    <box background="#1a7f37" radius="md" padding={2}>
+      <text color="#ffffff" weight="medium">〈〉 Code ▾</text>
+    </box>
+  </row>
+  <row justify="end">
+    <box border radius="md" padding={2} width="170px">
+      <row align="center">
+        <icon name="plus" size="sm"/>
+        Create new file
+      </row>
+      <divider/>
+      <box background="#dcfce7" radius="sm" padding={2}>
+        <row align="center">
+          <icon name="upload" color="#15803d" size="sm"/>
+          <text color="#15803d" weight="medium">Upload files</text>
+        </row>
+      </box>
+    </box>
+  </row>
+</box>
